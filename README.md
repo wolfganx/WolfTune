@@ -1,6 +1,13 @@
 # WolfTune 🐺
 
+[![Versão](https://img.shields.io/github/v/release/wolfganx/WolfTune?label=vers%C3%A3o&color=58a6ff)](../../releases)
+[![Downloads](https://img.shields.io/github/downloads/wolfganx/WolfTune/total?label=downloads&color=3fb950)](../../releases)
+[![Licença MIT](https://img.shields.io/github/license/wolfganx/WolfTune?label=licen%C3%A7a&color=8b949e)](LICENSE)
+![Windows 10 e 11](https://img.shields.io/badge/Windows-10%20e%2011-0078d4)
+
 **Limpeza, varredura e otimização de PC para Windows 10 e 11 — em linguagem simples, sem apagar nada sem você marcar e confirmar.**
+
+🌐 [Site com dicas de PC](https://wolfganx.github.io) · 📸 [Instagram @wolftune.app](https://www.instagram.com/wolftune.app) · 💬 [Discord da alcateia](https://discord.gg/SSDvprtDnV)
 
 O WolfTune é a suíte de otimização do **wolfganx_**. Ele abre em **janela própria** (usa o WebView2, o motor do Edge que já vem no Windows — sem aba no navegador; se o WebView2 faltar, ele avisa e abre no navegador como reserva), pede **administrador** (limpar cache do Windows, TRIM, ponto de restauração e enxergar todos os processos exigem essa permissão) e faz tudo via **PowerShell, com os comandos visíveis no relatório** — você vê exatamente o que ele executou.
 
