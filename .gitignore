@@ -1,0 +1,21 @@
+# Binario compilado: vai na pagina de Releases do GitHub, nao no codigo
+*.exe
+*.syso
+
+# Estado e registros gerados ao usar o programa
+wolftune-estado.json
+wolftune-remocoes.json
+quarentena/
+WolfTune-Quarentena/
+*relatorio*.txt
+
+# Pacote de publicacao (release pronta, zip do codigo, passo a passo)
+release/
+*.zip
+COMO-PUBLICAR.md
+
+# Temporarios e sistema
+*.log
+*.tmp
+.DS_Store
+Thumbs.db
